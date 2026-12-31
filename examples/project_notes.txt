@@ -1,0 +1,3 @@
+Project notes
+The next project review is scheduled for April 18.
+The team will review the document ingestion workflow and the chat interface.
